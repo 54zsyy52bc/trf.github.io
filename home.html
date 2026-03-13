@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TRY.F 2026 | 定义未来创造者</title>
+    <style>
+        :root {
+            --bg-color: #0a0a0a;
+            --text-color: #ffffff;
+            --c1: #FF3B30; /* 红 */
+            --c2: #FF9500; /* 橙 */
+            --c3: #34C759; /* 绿 */
+            --c4: #007AFF; /* 蓝 */
+        }
+        body {
+            margin: 0;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            text-align: center;
+            overflow-x: hidden;
+        }
+        .container {
+            max-width: 800px;
+            padding: 20px;
+            animation: fadeIn 1.5s ease-out;
+        }
+        h1 {
+            font-size: 4rem;
+            margin-bottom: 10px;
+            letter-spacing: -2px;
+            background: linear-gradient(90deg, var(--c1), var(--c2), var(--c3), var(--c4));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            font-weight: 800;
+        }
+        p.subtitle {
+            font-size: 1.5rem;
+            color: #888;
+            margin-bottom: 40px;
+        }
+        .btn-group {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+        .btn {
+            padding: 15px 40px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 1.2rem;
+            transition: transform 0.2s, box-shadow 0.2s;
+            border: none;
+            cursor: pointer;
+        }
+        .btn-primary {
+            background: linear-gradient(90deg, var(--c1), var(--c4));
+            color: white;
+            box-shadow: 0 4px 15px rgba(0, 122, 255, 0.4);
+        }
+        .btn-secondary {
+            background: transparent;
+            border: 2px solid #333;
+            color: #ccc;
+        }
+        .btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 25px rgba(255, 59, 48, 0.4);
+        }
+        .features {
+            margin-top: 60px;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            text-align: left;
+        }
+        .feature-card {
+            background: #1a1a1a;
+            padding: 20px;
+            border-radius: 12px;
+            border-left: 4px solid var(--c3);
+        }
+        .feature-card h3 { margin-top: 0; color: var(--c2); }
+        
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        @media (max-width: 600px) {
+            h1 { font-size: 2.5rem; }
+            .btn-group { flex-direction: column; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- 标题区域 -->
+        <h1>TRY.F 2026</h1>
+        <p class="subtitle">定义未来创造者 · 四大赛道 · 极致协作</p>
+
+        <!-- 按钮区域：请替换下方的 href 为您的飞书表单链接 -->
+        <div class="btn-group">
+            <a href="在此处粘贴您的飞书表单链接" class="btn btn-primary" target="_blank">🚀 立即报名参赛</a>
+            <a href="在此处粘贴您的飞书知识库/语雀文档链接" class="btn btn-secondary" target="_blank">📖 查看赛事详情</a>
+        </div>
+
+        <!-- 赛道介绍 -->
+        <div class="features">
+            <div class="feature-card" style="border-color: var(--c1)">
+                <h3>Challenge</h3>
+                <p>极限黑客松，48小时从0到1构建颠覆性产品。</p>
+            </div>
+            <div class="feature-card" style="border-color: var(--c2)">
+                <h3>Express</h3>
+                <p>快速原型赛，验证创意，极速迭代。</p>
+            </div>
+            <div class="feature-card" style="border-color: var(--c3)">
+                <h3>Idea</h3>
+                <p>创意提案赛，用思维改变世界。</p>
+            </div>
+            <div class="feature-card" style="border-color: var(--c4)">
+                <h3>Starter</h3>
+                <p>新手入门营，探索技术边界的第一步。</p>
+            </div>
+        </div>
+        
+        <p style="margin-top: 50px; color: #555; font-size: 0.9rem;">
+            Powered by Lark & Gitee Pages
+        </p>
+    </div>
+</body>
+</html>
